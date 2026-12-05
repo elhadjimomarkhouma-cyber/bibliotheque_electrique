@@ -1,0 +1,9929 @@
+[
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    15.0,
+    28.0
+   ],
+   "380": [
+    15.0,
+    30.0
+   ]
+  },
+  "disj": "NS100",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "24/40",
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    18.5,
+    35.0
+   ],
+   "380": [
+    18.5,
+    37.0
+   ]
+  },
+  "disj": "NS100",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "24/40",
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    22.0,
+    40.0
+   ],
+   "380": [
+    22.0,
+    44.0
+   ]
+  },
+  "disj": "NS100",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "30/50",
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ],
+   "380": [
+    30.0,
+    60.0
+   ]
+  },
+  "disj": "NS100",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    37.0,
+    66.0
+   ],
+   "380": [
+    37.0,
+    72.0
+   ]
+  },
+  "disj": "NS100",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC1-D80",
+   "LC1-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    45.0,
+    80.0
+   ],
+   "380": [
+    45.0,
+    85.0
+   ]
+  },
+  "disj": "NS100",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "60/100",
+  "contacteurs": [
+   "LC1-D115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    45.0,
+    80.0
+   ],
+   "380": [
+    45.0,
+    85.0
+   ]
+  },
+  "disj": "NS400",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "60/120",
+  "contacteurs": [
+   "LC1-F185",
+   "LC1-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    55.0,
+    100.0
+   ],
+   "380": [
+    55.0,
+    105.0
+   ]
+  },
+  "disj": "NS160",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "90/150",
+  "contacteurs": [
+   "LC1-D115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    55.0,
+    100.0
+   ],
+   "380": [
+    55.0,
+    105.0
+   ]
+  },
+  "disj": "NS400",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "60/120",
+  "contacteurs": [
+   "LC1-F185",
+   "LC1-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    75.0,
+    135.0
+   ],
+   "380": [
+    75.0,
+    138.0
+   ]
+  },
+  "disj": "NS160",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "90/150",
+  "contacteurs": [
+   "LC1-D150"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    75.0,
+    135.0
+   ],
+   "380": [
+    75.0,
+    138.0
+   ]
+  },
+  "disj": "NS400",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "100/200",
+  "contacteurs": [
+   "LC1-F185"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    90.0,
+    165.0
+   ],
+   "380": [
+    90.0,
+    170.0
+   ]
+  },
+  "disj": "NS250",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC1-F185"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    90.0,
+    165.0
+   ],
+   "380": [
+    90.0,
+    170.0
+   ]
+  },
+  "disj": "NS400",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "100/200",
+  "contacteurs": [
+   "LC1-F185"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    110.0,
+    200.0
+   ],
+   "380": [
+    110.0,
+    205.0
+   ]
+  },
+  "disj": "NS250",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": "13 Irth",
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC1-F225"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    110.0,
+    200.0
+   ],
+   "380": [
+    110.0,
+    205.0
+   ]
+  },
+  "disj": "NS400",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "100/200",
+  "contacteurs": [
+   "LC1-F225"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    132.0,
+    240.0
+   ],
+   "380": [
+    132.0,
+    250.0
+   ]
+  },
+  "disj": "NS400",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "160/320",
+  "contacteurs": [
+   "LC1-F265"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    160.0,
+    280.0
+   ],
+   "380": [
+    160.0,
+    300.0
+   ]
+  },
+  "disj": "NS400",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "160/320",
+  "contacteurs": [
+   "LC1-F330"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    200.0,
+    340.0
+   ],
+   "380": [
+    200.0,
+    370.0
+   ]
+  },
+  "disj": "NS630",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "250/500",
+  "contacteurs": [
+   "LC1-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    220.0,
+    385.0
+   ],
+   "380": [
+    220.0,
+    408.0
+   ]
+  },
+  "disj": "NS630",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "250/500",
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    250.0,
+    425.0
+   ],
+   "380": [
+    250.0,
+    460.0
+   ]
+  },
+  "disj": "NS630",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": "13 Irth",
+  "irth_decl": "250/500",
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    0.18,
+    0.6
+   ],
+   "380": [
+    0.18,
+    0.7
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "1,5",
+  "decl": null,
+  "irm": "13,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 05",
+    "plage": "0,63/1"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    0.25,
+    0.8
+   ],
+   "380": [
+    0.25,
+    0.9
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "1,5",
+  "decl": null,
+  "irm": "13,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 05",
+    "plage": "0,63/1"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    0.37,
+    1.1
+   ],
+   "380": [
+    0.37,
+    1.2
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": "22,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 06",
+    "plage": "1/1,6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    0.55,
+    1.5
+   ],
+   "380": [
+    0.55,
+    1.6
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": "32,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    0.75,
+    1.8
+   ],
+   "380": [
+    0.75,
+    2.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": "32,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    1.1,
+    2.6
+   ],
+   "380": [
+    1.1,
+    2.8
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": "57",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    1.5,
+    3.4
+   ],
+   "380": [
+    1.5,
+    3.7
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": "57",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    2.2,
+    4.8
+   ],
+   "380": [
+    2.2,
+    5.3
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": "82",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D25"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 10",
+    "plage": "4/6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    3.0,
+    6.5
+   ],
+   "380": [
+    3.0,
+    7.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": "113",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 12",
+    "plage": "5,5/8"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    4.0,
+    8.2
+   ],
+   "380": [
+    4.0,
+    9.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": "138",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    5.5,
+    11.0
+   ],
+   "380": [
+    5.5,
+    12.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": "163",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    7.5,
+    14.0
+   ],
+   "380": [
+    7.5,
+    16.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "250",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    10.0,
+    19.0
+   ],
+   "380": [
+    10.0,
+    21.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "325",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    11.0,
+    21.0
+   ],
+   "380": [
+    11.0,
+    23.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "325",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    15.0,
+    28.0
+   ],
+   "380": [
+    15.0,
+    30.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": "450",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-D80"
+    ],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    18.5,
+    34.0
+   ],
+   "380": [
+    18.5,
+    37.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": "550",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-D80"
+    ],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    22.0,
+    40.0
+   ],
+   "380": [
+    22.0,
+    43.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": "650",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-D80"
+    ],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ],
+   "380": [
+    30.0,
+    59.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": "880",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 59",
+    "plage": "48/65"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-D80"
+    ],
+    "relais": [
+     {
+      "ref": "LR9-F53 63",
+      "plage": "48/80"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K124",
+  "points": {
+   "415": [
+    37.0,
+    66.0
+   ],
+   "380": [
+    37.0,
+    72.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": "1040",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 63",
+    "plage": "63/80"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-D80"
+    ],
+    "relais": [
+     {
+      "ref": "LR9-F53 63",
+      "plage": "48/80"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    0.37,
+    1.1
+   ],
+   "380": [
+    0.37,
+    1.2
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": "22,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 06",
+    "plage": "1/1,6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    0.55,
+    1.5
+   ],
+   "380": [
+    0.55,
+    1.6
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": "32,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    0.75,
+    1.8
+   ],
+   "380": [
+    0.75,
+    2.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": "32,5",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    1.1,
+    2.6
+   ],
+   "380": [
+    1.1,
+    2.8
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": "57",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    1.5,
+    3.4
+   ],
+   "380": [
+    1.5,
+    3.7
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": "57",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    2.2,
+    4.8
+   ],
+   "380": [
+    2.2,
+    5.3
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": "82",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 10",
+    "plage": "4/6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    3.0,
+    6.5
+   ],
+   "380": [
+    3.0,
+    7.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": "113",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 12",
+    "plage": "5,5/8"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    4.0,
+    8.2
+   ],
+   "380": [
+    4.0,
+    9.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": "138",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    5.5,
+    11.0
+   ],
+   "380": [
+    5.5,
+    12.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": "163",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    7.5,
+    14.0
+   ],
+   "380": [
+    7.5,
+    16.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "250",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    10.0,
+    19.0
+   ],
+   "380": [
+    10.0,
+    21.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "325",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    11.0,
+    21.0
+   ],
+   "380": [
+    11.0,
+    23.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "325",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    15.0,
+    28.0
+   ],
+   "380": [
+    15.0,
+    30.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": "450",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    18.5,
+    34.0
+   ],
+   "380": [
+    18.5,
+    37.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": "550",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    22.0,
+    40.0
+   ],
+   "380": [
+    22.0,
+    43.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": "650",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ],
+   "380": [
+    30.0,
+    59.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": "900",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 59",
+    "plage": "48/65"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 63",
+      "plage": "48/80"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    37.0,
+    66.0
+   ],
+   "380": [
+    37.0,
+    72.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": "1100",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 63",
+    "plage": "63/80"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 63",
+      "plage": "48/80"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    45.0,
+    80.0
+   ],
+   "380": [
+    45.0,
+    85.0
+   ]
+  },
+  "disj": "NS100-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": "1300",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 67",
+    "plage": "60/100"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-F115"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    55.0,
+    100.0
+   ],
+   "380": [
+    55.0,
+    105.0
+   ]
+  },
+  "disj": "NS160-MA",
+  "cal": "150",
+  "decl": null,
+  "irm": "1500",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 69",
+    "plage": "90/150"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-F115"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    75.0,
+    135.0
+   ],
+   "380": [
+    75.0,
+    140.0
+   ]
+  },
+  "disj": "NS160-MA",
+  "cal": "150",
+  "decl": null,
+  "irm": "1950",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D150"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 69",
+    "plage": "90/150"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-F150"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    90.0,
+    160.0
+   ],
+   "380": [
+    90.0,
+    170.0
+   ]
+  },
+  "disj": "NS250-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": "2420",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F185"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 71",
+    "plage": "132/220"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    110.0,
+    200.0
+   ],
+   "380": [
+    110.0,
+    210.0
+   ]
+  },
+  "disj": "NS250-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": "2860",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F225"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 71",
+    "plage": "132/220"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    110.0,
+    200.0
+   ],
+   "380": [
+    110.0,
+    210.0
+   ]
+  },
+  "disj": "NS400-MA",
+  "cal": "320",
+  "decl": null,
+  "irm": "2880",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F265"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 71",
+    "plage": "132/220"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    132.0,
+    230.0
+   ],
+   "380": [
+    132.0,
+    250.0
+   ]
+  },
+  "disj": "NS400-MA",
+  "cal": "320",
+  "decl": null,
+  "irm": "3500",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F265"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    160.0,
+    270.0
+   ],
+   "380": [
+    160.0,
+    300.0
+   ]
+  },
+  "disj": "NS400-MA",
+  "cal": "320",
+  "decl": null,
+  "irm": "4000",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F330"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    200.0,
+    361.0
+   ],
+   "380": [
+    200.0,
+    380.0
+   ]
+  },
+  "disj": "NS630-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": "5700",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    220.0,
+    380.0
+   ],
+   "380": [
+    220.0,
+    420.0
+   ]
+  },
+  "disj": "NS630-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": "6300",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 2,
+  "demarrage": "DOL",
+  "src": "K125",
+  "points": {
+   "415": [
+    250.0,
+    430.0
+   ],
+   "380": [
+    250.0,
+    480.0
+   ]
+  },
+  "disj": "NS630-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": "6300",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    0.37,
+    1.1
+   ],
+   "440": [
+    0.37,
+    1.0
+   ],
+   "380": [
+    0.37,
+    1.2
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "1,6",
+  "decl": null,
+  "irm": "20",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1306",
+    "plage": "1/1,6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    0.55,
+    1.5
+   ],
+   "440": [
+    0.55,
+    1.4
+   ],
+   "380": [
+    0.55,
+    1.6
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "1,6",
+  "decl": null,
+  "irm": "20",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1306",
+    "plage": "1,25/2"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    0.75,
+    2.0
+   ],
+   "415": [
+    0.75,
+    1.8
+   ],
+   "440": [
+    0.75,
+    1.7
+   ],
+   "230": [
+    0.37,
+    2.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": "30",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1307",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    1.1,
+    2.6
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "4",
+  "decl": null,
+  "irm": "50",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1308",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    1.1,
+    2.8
+   ],
+   "415": [
+    1.5,
+    3.4
+   ],
+   "440": [
+    1.5,
+    3.1
+   ],
+   "230": [
+    0.55,
+    2.8
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "4",
+  "decl": null,
+  "irm": "50",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1308",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    2.2,
+    5.3
+   ],
+   "415": [
+    2.2,
+    4.8
+   ],
+   "440": [
+    2.2,
+    4.5
+   ],
+   "230": [
+    11.0,
+    5.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": "75",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1310",
+    "plage": "4/6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    3.0,
+    7.0
+   ],
+   "415": [
+    3.0,
+    6.5
+   ],
+   "440": [
+    3.0,
+    5.8
+   ],
+   "230": [
+    1.5,
+    6.5
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "10",
+  "decl": null,
+  "irm": "120",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1312",
+    "plage": "5,5/8"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    4.0,
+    9.0
+   ],
+   "415": [
+    4.0,
+    8.2
+   ],
+   "440": [
+    4.0,
+    7.9
+   ],
+   "230": [
+    2.2,
+    9.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "10",
+  "decl": null,
+  "irm": "120",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1314",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    5.5,
+    11.0
+   ],
+   "380": [
+    5.5,
+    12.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": "150",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1316",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    7.5,
+    16.0
+   ],
+   "415": [
+    7.5,
+    14.0
+   ],
+   "440": [
+    7.5,
+    13.7
+   ],
+   "230": [
+    4.0,
+    15.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "16",
+  "decl": null,
+  "irm": "190",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1321",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    9.0,
+    17.0
+   ],
+   "440": [
+    9.0,
+    16.9
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "300",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1321",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    11.0,
+    23.0
+   ],
+   "415": [
+    11.0,
+    21.0
+   ],
+   "440": [
+    11.0,
+    20.1
+   ],
+   "230": [
+    5.5,
+    20.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "25",
+  "decl": null,
+  "irm": "300",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D25"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D1322",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    15.0,
+    30.0
+   ],
+   "415": [
+    15.0,
+    28.0
+   ],
+   "440": [
+    15.0,
+    26.5
+   ],
+   "230": [
+    7.5,
+    28.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "40",
+  "decl": null,
+  "irm": "480",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D3353",
+    "plage": "23/32"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    18.5,
+    37.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "40",
+  "decl": null,
+  "irm": "480",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D3355",
+    "plage": "30/40"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    22.0,
+    40.0
+   ],
+   "440": [
+    22.0,
+    39.0
+   ],
+   "230": [
+    11.0,
+    39.0
+   ]
+  },
+  "disj": "C60L-NC100L MA",
+  "cal": "40",
+  "decl": null,
+  "irm": "480",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D3357",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    25.0,
+    47.0
+   ],
+   "380": [
+    22.0,
+    43.0
+   ]
+  },
+  "disj": "NG125L MA",
+  "cal": "63",
+  "decl": null,
+  "irm": "750",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D3357",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "440": [
+    30.0,
+    51.5
+   ],
+   "230": [
+    15.0,
+    52.0
+   ]
+  },
+  "disj": "NG125L MA",
+  "cal": "63",
+  "decl": null,
+  "irm": "750",
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [
+   {
+    "ref": "LR2 D3359",
+    "plage": "48/65"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    0.55,
+    1.2
+   ],
+   "415": [
+    0.37,
+    1.1
+   ],
+   "690": [
+    0.75,
+    1.2
+   ],
+   "380": [
+    0.37,
+    1.2
+   ],
+   "440": [
+    0.37,
+    1.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 06",
+    "plage": "1/1,6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    0.75,
+    1.5
+   ],
+   "415": [
+    0.55,
+    1.5
+   ],
+   "690": [
+    1.0,
+    1.5
+   ],
+   "380": [
+    0.55,
+    1.6
+   ],
+   "440": [
+    0.55,
+    1.4
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 06",
+    "plage": "1,25/2"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    0.75,
+    2.0
+   ],
+   "415": [
+    0.75,
+    1.8
+   ],
+   "440": [
+    0.75,
+    1.7
+   ],
+   "230": [
+    0.37,
+    1.8
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    1.1,
+    2.0
+   ],
+   "440": [
+    1.1,
+    2.4
+   ],
+   "690": [
+    1.5,
+    2.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    1.5,
+    2.6
+   ],
+   "415": [
+    1.1,
+    2.5
+   ],
+   "690": [
+    2.2,
+    2.8
+   ],
+   "230": [
+    0.55,
+    2.8
+   ],
+   "380": [
+    1.1,
+    2.8
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    1.5,
+    3.5
+   ],
+   "440": [
+    1.5,
+    3.1
+   ],
+   "690": [
+    3.0,
+    3.8
+   ],
+   "380": [
+    1.5,
+    3.7
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    3.0,
+    5.0
+   ],
+   "415": [
+    2.2,
+    4.8
+   ],
+   "690": [
+    4.0,
+    4.9
+   ],
+   "230": [
+    1.1,
+    4.4
+   ],
+   "380": [
+    2.2,
+    5.0
+   ],
+   "440": [
+    2.2,
+    4.5
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 10",
+    "plage": "4/6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    4.0,
+    6.5
+   ],
+   "415": [
+    3.0,
+    6.5
+   ],
+   "690": [
+    5.5,
+    6.6
+   ],
+   "230": [
+    1.5,
+    6.1
+   ],
+   "380": [
+    3.0,
+    6.6
+   ],
+   "440": [
+    3.0,
+    5.8
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 12",
+    "plage": "5,5/8"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    5.5,
+    9.0
+   ],
+   "415": [
+    4.0,
+    8.2
+   ],
+   "230": [
+    2.2,
+    8.7
+   ],
+   "380": [
+    4.0,
+    8.5
+   ],
+   "440": [
+    4.0,
+    7.9
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    7.5,
+    8.9
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    7.5,
+    12.0
+   ],
+   "415": [
+    5.5,
+    11.0
+   ],
+   "230": [
+    3.0,
+    11.5
+   ],
+   "380": [
+    5.5,
+    11.5
+   ],
+   "440": [
+    5.5,
+    10.4
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    9.0,
+    14.0
+   ],
+   "415": [
+    7.5,
+    14.0
+   ],
+   "230": [
+    4.0,
+    14.5
+   ],
+   "380": [
+    7.5,
+    15.5
+   ],
+   "440": [
+    7.5,
+    13.7
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    10.0,
+    15.0
+   ],
+   "415": [
+    9.0,
+    17.0
+   ],
+   "440": [
+    9.0,
+    16.9
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    10.0,
+    11.5
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    11.0,
+    18.4
+   ],
+   "415": [
+    11.0,
+    21.0
+   ],
+   "230": [
+    5.5,
+    20.0
+   ],
+   "380": [
+    11.0,
+    22.0
+   ],
+   "440": [
+    11.0,
+    20.1
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D25"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    15.0,
+    17.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D25"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    18.5,
+    21.3
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    18.5,
+    28.5
+   ],
+   "415": [
+    15.0,
+    28.0
+   ],
+   "230": [
+    7.5,
+    28.0
+   ],
+   "380": [
+    15.0,
+    30.0
+   ],
+   "440": [
+    15.0,
+    26.5
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    22.0,
+    33.0
+   ],
+   "690": [
+    30.0,
+    34.6
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "380": [
+    18.5,
+    37.0
+   ],
+   "415": [
+    22.0,
+    40.0
+   ],
+   "440": [
+    22.0,
+    39.0
+   ],
+   "230": [
+    11.0,
+    39.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    30.0,
+    45.0
+   ],
+   "415": [
+    25.0,
+    47.0
+   ],
+   "690": [
+    33.0,
+    39.0
+   ],
+   "380": [
+    22.0,
+    44.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "440": [
+    30.0,
+    51.5
+   ],
+   "230": [
+    15.0,
+    52.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 59",
+    "plage": "48/65"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    37.0,
+    42.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    37.0,
+    55.0
+   ],
+   "415": [
+    30.0,
+    55.0
+   ],
+   "230": [
+    18.5,
+    64.0
+   ],
+   "380": [
+    30.0,
+    59.0
+   ],
+   "440": [
+    37.0,
+    64.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 59",
+    "plage": "48/65"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "415": [
+    37.0,
+    66.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 61",
+    "plage": "55/70"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    45.0,
+    49.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "500": [
+    55.0,
+    80.0
+   ],
+   "415": [
+    45.0,
+    80.0
+   ],
+   "230": [
+    22.0,
+    75.0
+   ],
+   "380": [
+    37.0,
+    72.0
+   ],
+   "440": [
+    45.0,
+    76.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 63",
+    "plage": "63/80"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    55.0,
+    60.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 63",
+    "plage": "48/80"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K136",
+  "points": {
+   "690": [
+    75.0,
+    80.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    0.55,
+    1.2
+   ],
+   "415": [
+    0.37,
+    1.1
+   ],
+   "690": [
+    0.75,
+    1.2
+   ],
+   "380": [
+    0.37,
+    1.2
+   ],
+   "440": [
+    0.37,
+    1.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 06",
+    "plage": "1/1,6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    0.75,
+    1.5
+   ],
+   "415": [
+    0.55,
+    1.5
+   ],
+   "690": [
+    1.0,
+    1.5
+   ],
+   "380": [
+    0.55,
+    1.6
+   ],
+   "440": [
+    0.55,
+    1.4
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 06",
+    "plage": "1,25/2"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "380": [
+    0.75,
+    2.0
+   ],
+   "415": [
+    0.75,
+    1.8
+   ],
+   "440": [
+    0.75,
+    1.7
+   ],
+   "230": [
+    0.37,
+    1.8
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    1.1,
+    2.0
+   ],
+   "440": [
+    1.1,
+    2.4
+   ],
+   "690": [
+    1.5,
+    2.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "2,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    1.5,
+    2.6
+   ],
+   "415": [
+    1.1,
+    2.5
+   ],
+   "690": [
+    2.2,
+    2.8
+   ],
+   "230": [
+    0.55,
+    2.8
+   ],
+   "380": [
+    1.1,
+    2.8
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "415": [
+    1.5,
+    3.5
+   ],
+   "440": [
+    1.5,
+    3.1
+   ],
+   "690": [
+    3.0,
+    3.8
+   ],
+   "380": [
+    1.5,
+    3.7
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    3.0,
+    5.0
+   ],
+   "415": [
+    2.2,
+    4.8
+   ],
+   "690": [
+    4.0,
+    4.9
+   ],
+   "230": [
+    1.1,
+    4.4
+   ],
+   "380": [
+    2.2,
+    5.0
+   ],
+   "440": [
+    2.2,
+    4.5
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 10",
+    "plage": "4/6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    4.0,
+    6.5
+   ],
+   "415": [
+    3.0,
+    6.5
+   ],
+   "690": [
+    5.5,
+    6.6
+   ],
+   "230": [
+    1.5,
+    6.1
+   ],
+   "380": [
+    3.0,
+    6.6
+   ],
+   "440": [
+    3.0,
+    5.8
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 12",
+    "plage": "5,5/8"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    5.5,
+    9.0
+   ],
+   "415": [
+    4.0,
+    8.2
+   ],
+   "230": [
+    2.2,
+    8.7
+   ],
+   "380": [
+    4.0,
+    8.5
+   ],
+   "440": [
+    4.0,
+    7.9
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "690": [
+    7.5,
+    8.9
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    7.5,
+    12.0
+   ],
+   "415": [
+    5.5,
+    11.0
+   ],
+   "230": [
+    3.0,
+    11.5
+   ],
+   "380": [
+    5.5,
+    11.5
+   ],
+   "440": [
+    5.5,
+    10.4
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    9.0,
+    14.0
+   ],
+   "415": [
+    7.5,
+    14.0
+   ],
+   "230": [
+    4.0,
+    14.5
+   ],
+   "380": [
+    7.5,
+    15.5
+   ],
+   "440": [
+    7.5,
+    13.7
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    10.0,
+    15.0
+   ],
+   "415": [
+    9.0,
+    17.0
+   ],
+   "440": [
+    9.0,
+    16.9
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "690": [
+    10.0,
+    11.5
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    11.0,
+    18.4
+   ],
+   "415": [
+    11.0,
+    21.0
+   ],
+   "230": [
+    5.5,
+    20.0
+   ],
+   "380": [
+    11.0,
+    22.0
+   ],
+   "440": [
+    11.0,
+    20.1
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D25"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "690": [
+    15.0,
+    17.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D25"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "690": [
+    18.5,
+    21.3
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    18.5,
+    28.5
+   ],
+   "415": [
+    15.0,
+    28.0
+   ],
+   "230": [
+    7.5,
+    28.0
+   ],
+   "380": [
+    15.0,
+    30.0
+   ],
+   "440": [
+    15.0,
+    26.5
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    22.0,
+    33.0
+   ],
+   "690": [
+    30.0,
+    34.6
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "380": [
+    18.5,
+    37.0
+   ],
+   "415": [
+    22.0,
+    40.0
+   ],
+   "440": [
+    22.0,
+    39.0
+   ],
+   "230": [
+    11.0,
+    39.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    30.0,
+    45.0
+   ],
+   "415": [
+    25.0,
+    47.0
+   ],
+   "690": [
+    33.0,
+    39.0
+   ],
+   "380": [
+    22.0,
+    44.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ],
+   "690": [
+    37.0,
+    42.0
+   ],
+   "230": [
+    15.0,
+    52.0
+   ],
+   "380": [
+    30.0,
+    59.0
+   ],
+   "440": [
+    30.0,
+    51.5
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 57",
+      "plage": "30/50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    37.0,
+    55.0
+   ],
+   "440": [
+    37.0,
+    64.0
+   ],
+   "230": [
+    18.5,
+    64.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 59",
+    "plage": "48/65"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 63",
+      "plage": "48/80"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "690": [
+    45.0,
+    49.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 63",
+      "plage": "48/80"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "500": [
+    55.0,
+    80.0
+   ],
+   "415": [
+    45.0,
+    80.0
+   ],
+   "230": [
+    22.0,
+    75.0
+   ],
+   "380": [
+    37.0,
+    72.0
+   ],
+   "440": [
+    45.0,
+    76.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 63",
+    "plage": "63/80"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 63",
+      "plage": "48/80"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "380": [
+    45.0,
+    85.0
+   ],
+   "230": [
+    25.0,
+    85.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D95"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 65",
+    "plage": "80/93"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [],
+    "relais": [
+     {
+      "ref": "LR9-F53 67",
+      "plage": "60/100"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "690": [
+    55.0,
+    60.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 63",
+    "plage": "48/80"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-F115"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K137",
+  "points": {
+   "415": [
+    55.0,
+    100.0
+   ],
+   "440": [
+    55.0,
+    96.0
+   ],
+   "690": [
+    75.0,
+    80.0
+   ],
+   "230": [
+    30.0,
+    100.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 67",
+    "plage": "60/100"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC1-F115"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    75.0,
+    110.0
+   ],
+   "415": [
+    75.0,
+    135.0
+   ],
+   "690": [
+    90.0,
+    100.0
+   ],
+   "230": [
+    37.0,
+    125.0
+   ],
+   "380": [
+    55.0,
+    105.0
+   ],
+   "440": [
+    75.0,
+    124.0
+   ]
+  },
+  "disj": "NS160N/H/L-MA",
+  "cal": "150",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-D150"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-D53 69",
+    "plage": "90/150"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    75.0,
+    140.0
+   ],
+   "500": [
+    90.0,
+    130.0
+   ],
+   "690": [
+    110.0,
+    120.0
+   ],
+   "230": [
+    45.0,
+    150.0
+   ]
+  },
+  "disj": "NS160N/H/L-MA",
+  "cal": "150",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F150"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 69",
+    "plage": "100/160"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    110.0,
+    156.0
+   ],
+   "415": [
+    90.0,
+    160.0
+   ],
+   "230": [
+    55.0,
+    180.0
+   ],
+   "380": [
+    90.0,
+    170.0
+   ],
+   "440": [
+    110.0,
+    180.0
+   ]
+  },
+  "disj": "NS250N/H/L-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F185"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 71",
+    "plage": "132/220"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "415": [
+    110.0,
+    200.0
+   ],
+   "440": [
+    132.0,
+    215.0
+   ],
+   "380": [
+    110.0,
+    210.0
+   ]
+  },
+  "disj": "NS250N/H/L-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F225"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 71",
+    "plage": "132/220"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    132.0,
+    190.0
+   ],
+   "690": [
+    160.0,
+    175.0
+   ]
+  },
+  "disj": "NS250N/H/L-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F265"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 71",
+    "plage": "132/220"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    160.0,
+    228.0
+   ],
+   "415": [
+    132.0,
+    230.0
+   ],
+   "230": [
+    75.0,
+    250.0
+   ],
+   "380": [
+    132.0,
+    250.0
+   ],
+   "440": [
+    160.0,
+    256.0
+   ]
+  },
+  "disj": "NS400N/H/L-MA",
+  "cal": "320",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F265"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    200.0,
+    281.0
+   ],
+   "415": [
+    160.0,
+    270.0
+   ],
+   "690": [
+    220.0,
+    240.0
+   ],
+   "230": [
+    90.0,
+    312.0
+   ],
+   "380": [
+    160.0,
+    300.0
+   ]
+  },
+  "disj": "NS400N/H/L-MA",
+  "cal": "320",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F330"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    220.0,
+    310.0
+   ],
+   "415": [
+    220.0,
+    380.0
+   ],
+   "230": [
+    110.0,
+    360.0
+   ],
+   "380": [
+    200.0,
+    380.0
+   ],
+   "440": [
+    220.0,
+    360.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "690": [
+    250.0,
+    270.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/300"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "440": [
+    250.0,
+    401.0
+   ],
+   "690": [
+    335.0,
+    335.0
+   ],
+   "380": [
+    220.0,
+    420.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    250.0,
+    480.0
+   ],
+   "415": [
+    250.0,
+    430.0
+   ],
+   "500": [
+    315.0,
+    445.0
+   ],
+   "230": [
+    150.0,
+    480.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "440": [
+    300.0,
+    480.0
+   ],
+   "690": [
+    375.0,
+    400.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 81",
+    "plage": "380/630"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    375.0,
+    530.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ],
+   "380": [
+    300.0,
+    570.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ]
+  },
+  "disj": "C801N/H-STR35ME",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 81",
+    "plage": "380/630"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    400.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ],
+   "380": [
+    300.0,
+    570.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ]
+  },
+  "disj": "C1001L-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 81",
+    "plage": "380/630"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    450.0,
+    630.0
+   ],
+   "415": [
+    335.0,
+    580.0
+   ],
+   "230": [
+    200.0,
+    630.0
+   ],
+   "380": [
+    335.0,
+    630.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C801N/H-STR35ME",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 81",
+    "plage": "380/630"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    450.0,
+    630.0
+   ],
+   "415": [
+    335.0,
+    580.0
+   ],
+   "230": [
+    200.0,
+    630.0
+   ],
+   "380": [
+    335.0,
+    630.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C1001L-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 81",
+    "plage": "380/630"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    375.0,
+    700.0
+   ],
+   "415": [
+    375.0,
+    650.0
+   ],
+   "440": [
+    400.0,
+    650.0
+   ],
+   "230": [
+    220.0,
+    700.0
+   ]
+  },
+  "disj": "NS800N/H/L-Micrologic 5.0",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    375.0,
+    700.0
+   ],
+   "415": [
+    375.0,
+    650.0
+   ],
+   "440": [
+    400.0,
+    650.0
+   ],
+   "230": [
+    220.0,
+    700.0
+   ]
+  },
+  "disj": "C801N/H-STR35ME",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    375.0,
+    700.0
+   ],
+   "415": [
+    375.0,
+    650.0
+   ],
+   "440": [
+    400.0,
+    650.0
+   ],
+   "230": [
+    220.0,
+    700.0
+   ]
+  },
+  "disj": "C1001L-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "415": [
+    400.0,
+    690.0
+   ],
+   "440": [
+    450.0,
+    720.0
+   ],
+   "380": [
+    400.0,
+    750.0
+   ]
+  },
+  "disj": "C801N/H-STR35ME",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "415": [
+    400.0,
+    690.0
+   ],
+   "440": [
+    450.0,
+    720.0
+   ],
+   "380": [
+    400.0,
+    750.0
+   ]
+  },
+  "disj": "C1001L-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BL33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "690": [
+    560.0,
+    580.0
+   ]
+  },
+  "disj": "NS800N/H/L-Micrologic 5.0",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BL33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "690": [
+    560.0,
+    580.0
+   ]
+  },
+  "disj": "C1001L-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BL33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    450.0,
+    800.0
+   ],
+   "415": [
+    450.0,
+    750.0
+   ],
+   "500": [
+    500.0,
+    700.0
+   ],
+   "230": [
+    250.0,
+    800.0
+   ]
+  },
+  "disj": "NS800N/H/L-Micrologic 5.0",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    450.0,
+    800.0
+   ],
+   "415": [
+    450.0,
+    750.0
+   ],
+   "500": [
+    560.0,
+    760.0
+   ],
+   "230": [
+    250.0,
+    800.0
+   ]
+  },
+  "disj": "NS1000N/H/L-Micrologic 5.0",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "380": [
+    450.0,
+    800.0
+   ],
+   "415": [
+    450.0,
+    750.0
+   ],
+   "500": [
+    560.0,
+    760.0
+   ],
+   "230": [
+    250.0,
+    800.0
+   ]
+  },
+  "disj": "C1001N/H-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 83",
+    "plage": "500/800"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    600.0,
+    830.0
+   ],
+   "415": [
+    500.0,
+    830.0
+   ],
+   "440": [
+    500.0,
+    800.0
+   ],
+   "380": [
+    500.0,
+    900.0
+   ]
+  },
+  "disj": "NS1000N/H/L-Micrologic 5.0",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 85",
+    "plage": "630/1000"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    600.0,
+    830.0
+   ],
+   "415": [
+    500.0,
+    830.0
+   ],
+   "440": [
+    560.0,
+    900.0
+   ],
+   "380": [
+    500.0,
+    900.0
+   ]
+  },
+  "disj": "C1001N/H-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-F83 85",
+    "plage": "630/1000"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    670.0,
+    920.0
+   ],
+   "415": [
+    560.0,
+    920.0
+   ],
+   "230": [
+    300.0,
+    970.0
+   ],
+   "380": [
+    560.0,
+    1000.0
+   ],
+   "440": [
+    600.0,
+    960.0
+   ]
+  },
+  "disj": "NS1250N/H/L-Micrologic 5.0",
+  "cal": "1250",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BP33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-FF83 85630/1000",
+    "plage": ""
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K138",
+  "points": {
+   "500": [
+    750.0,
+    1020.0
+   ],
+   "415": [
+    600.0,
+    1000.0
+   ],
+   "230": [
+    300.0,
+    970.0
+   ],
+   "380": [
+    600.0,
+    1100.0
+   ],
+   "440": [
+    670.0,
+    1080.0
+   ]
+  },
+  "disj": "C1251N/H-STR35ME",
+  "cal": "1250",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BP33"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-FF83 85630/1000",
+    "plage": ""
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    18.5,
+    28.5
+   ],
+   "415": [
+    15.0,
+    28.0
+   ],
+   "230": [
+    7.5,
+    28.0
+   ],
+   "380": [
+    15.0,
+    30.0
+   ],
+   "440": [
+    15.0,
+    26.5
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "24/40",
+  "contacteurs": [
+   "LC1-D32"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    22.0,
+    33.0
+   ],
+   "415": [
+    22.0,
+    40.0
+   ],
+   "690": [
+    30.0,
+    34.6
+   ],
+   "230": [
+    11.0,
+    39.0
+   ],
+   "380": [
+    18.5,
+    37.0
+   ],
+   "440": [
+    22.0,
+    39.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "24/40",
+  "contacteurs": [
+   "LC1-D40"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    30.0,
+    45.0
+   ],
+   "415": [
+    25.0,
+    47.0
+   ],
+   "690": [
+    33.0,
+    39.0
+   ],
+   "380": [
+    22.0,
+    44.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "30/50",
+  "contacteurs": [
+   "LC1-D50"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ],
+   "690": [
+    37.0,
+    42.0
+   ],
+   "230": [
+    15.0,
+    52.0
+   ],
+   "380": [
+    30.0,
+    59.0
+   ],
+   "440": [
+    30.0,
+    51.5
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    37.0,
+    55.0
+   ],
+   "440": [
+    37.0,
+    64.0
+   ],
+   "230": [
+    18.5,
+    64.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC1-D65"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    55.0,
+    80.0
+   ],
+   "415": [
+    37.0,
+    72.0
+   ],
+   "690": [
+    45.0,
+    49.0
+   ],
+   "230": [
+    22.0,
+    75.0
+   ],
+   "380": [
+    37.0,
+    72.0
+   ],
+   "440": [
+    45.0,
+    76.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC1-D80"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    45.0,
+    85.0
+   ],
+   "230": [
+    25.0,
+    85.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "60/100",
+  "contacteurs": [
+   "LC1-D95"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "690": [
+    55.0,
+    60.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "60/100",
+  "contacteurs": [
+   "LC1-D115",
+   "LC1-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "415": [
+    55.0,
+    100.0
+   ],
+   "440": [
+    55.0,
+    96.0
+   ],
+   "690": [
+    75.0,
+    80.0
+   ],
+   "230": [
+    30.0,
+    100.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "60/100",
+  "contacteurs": [
+   "LC1-D115",
+   "LC1-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    75.0,
+    110.0
+   ],
+   "415": [
+    75.0,
+    135.0
+   ],
+   "690": [
+    90.0,
+    100.0
+   ],
+   "230": [
+    37.0,
+    125.0
+   ],
+   "380": [
+    55.0,
+    105.0
+   ],
+   "440": [
+    75.0,
+    124.0
+   ]
+  },
+  "disj": "NS160N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "90/150",
+  "contacteurs": [
+   "LC1-D150"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    75.0,
+    140.0
+   ],
+   "500": [
+    90.0,
+    130.0
+   ],
+   "690": [
+    110.0,
+    120.0
+   ],
+   "230": [
+    45.0,
+    150.0
+   ]
+  },
+  "disj": "NS160N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "90/150",
+  "contacteurs": [
+   "LC1-F150"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    110.0,
+    156.0
+   ],
+   "415": [
+    90.0,
+    160.0
+   ],
+   "230": [
+    55.0,
+    180.0
+   ],
+   "380": [
+    90.0,
+    170.0
+   ],
+   "440": [
+    110.0,
+    180.0
+   ]
+  },
+  "disj": "NS250N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC1-F185"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "415": [
+    110.0,
+    200.0
+   ],
+   "440": [
+    132.0,
+    215.0
+   ],
+   "380": [
+    110.0,
+    210.0
+   ]
+  },
+  "disj": "NS250N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC1-F225"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    132.0,
+    190.0
+   ],
+   "690": [
+    160.0,
+    175.0
+   ]
+  },
+  "disj": "NS250N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC1-F265"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    160.0,
+    228.0
+   ],
+   "415": [
+    132.0,
+    230.0
+   ],
+   "230": [
+    75.0,
+    250.0
+   ],
+   "380": [
+    132.0,
+    250.0
+   ],
+   "440": [
+    160.0,
+    256.0
+   ]
+  },
+  "disj": "NS400N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "190/320",
+  "contacteurs": [
+   "LC1-F265"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    200.0,
+    281.0
+   ],
+   "415": [
+    160.0,
+    270.0
+   ],
+   "690": [
+    220.0,
+    240.0
+   ],
+   "230": [
+    90.0,
+    312.0
+   ],
+   "380": [
+    160.0,
+    300.0
+   ]
+  },
+  "disj": "NS400N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "190/320",
+  "contacteurs": [
+   "LC1-F330"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    220.0,
+    310.0
+   ],
+   "415": [
+    220.0,
+    380.0
+   ],
+   "690": [
+    250.0,
+    270.0
+   ],
+   "230": [
+    110.0,
+    360.0
+   ],
+   "380": [
+    200.0,
+    380.0
+   ],
+   "440": [
+    220.0,
+    360.0
+   ]
+  },
+  "disj": "NS630N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "300/500",
+  "contacteurs": [
+   "LC12-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    315.0,
+    445.0
+   ],
+   "440": [
+    250.0,
+    401.0
+   ],
+   "690": [
+    335.0,
+    335.0
+   ],
+   "380": [
+    220.0,
+    420.0
+   ]
+  },
+  "disj": "NS630N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "300/500",
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    250.0,
+    480.0
+   ],
+   "415": [
+    250.0,
+    430.0
+   ],
+   "500": [
+    335.0,
+    460.0
+   ],
+   "230": [
+    150.0,
+    480.0
+   ]
+  },
+  "disj": "NS630N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "300/500",
+  "contacteurs": [
+   "LC1-F500"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    355.0,
+    500.0
+   ],
+   "440": [
+    300.0,
+    480.0
+   ],
+   "690": [
+    375.0,
+    400.0
+   ]
+  },
+  "disj": "NS630N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "300/500",
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    400.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ],
+   "380": [
+    300.0,
+    570.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    400.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ],
+   "380": [
+    300.0,
+    570.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ]
+  },
+  "disj": "C801N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    400.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ],
+   "380": [
+    300.0,
+    570.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ]
+  },
+  "disj": "C1001L",
+  "cal": null,
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    450.0,
+    630.0
+   ],
+   "415": [
+    335.0,
+    580.0
+   ],
+   "230": [
+    200.0,
+    630.0
+   ],
+   "380": [
+    335.0,
+    630.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    450.0,
+    630.0
+   ],
+   "415": [
+    335.0,
+    580.0
+   ],
+   "230": [
+    200.0,
+    630.0
+   ],
+   "380": [
+    335.0,
+    630.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C801N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    450.0,
+    630.0
+   ],
+   "415": [
+    335.0,
+    580.0
+   ],
+   "230": [
+    200.0,
+    630.0
+   ],
+   "380": [
+    335.0,
+    630.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C1001L",
+  "cal": null,
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F630"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    375.0,
+    700.0
+   ],
+   "415": [
+    375.0,
+    650.0
+   ],
+   "440": [
+    400.0,
+    650.0
+   ],
+   "230": [
+    220.0,
+    700.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    375.0,
+    700.0
+   ],
+   "415": [
+    375.0,
+    650.0
+   ],
+   "440": [
+    400.0,
+    650.0
+   ],
+   "230": [
+    220.0,
+    700.0
+   ]
+  },
+  "disj": "C801N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    375.0,
+    700.0
+   ],
+   "415": [
+    375.0,
+    650.0
+   ],
+   "440": [
+    400.0,
+    650.0
+   ],
+   "230": [
+    220.0,
+    700.0
+   ]
+  },
+  "disj": "C1001L",
+  "cal": null,
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    500.0,
+    700.0
+   ],
+   "415": [
+    400.0,
+    690.0
+   ],
+   "440": [
+    450.0,
+    720.0
+   ],
+   "380": [
+    400.0,
+    700.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "250/630",
+  "contacteurs": [
+   "LC1-F800"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "690": [
+    560.0,
+    580.0
+   ]
+  },
+  "disj": "C801N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC1-BL33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "690": [
+    560.0,
+    580.0
+   ]
+  },
+  "disj": "C1001L",
+  "cal": null,
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC1-BL33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    450.0,
+    800.0
+   ],
+   "415": [
+    450.0,
+    720.0
+   ],
+   "500": [
+    500.0,
+    700.0
+   ],
+   "230": [
+    250.0,
+    800.0
+   ]
+  },
+  "disj": "NS1000N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "400/1000",
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "380": [
+    450.0,
+    800.0
+   ],
+   "415": [
+    450.0,
+    720.0
+   ],
+   "500": [
+    560.0,
+    760.0
+   ],
+   "230": [
+    250.0,
+    800.0
+   ]
+  },
+  "disj": "C1001N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "400/1000",
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    600.0,
+    830.0
+   ],
+   "415": [
+    500.0,
+    830.0
+   ],
+   "440": [
+    500.0,
+    800.0
+   ],
+   "380": [
+    500.0,
+    900.0
+   ]
+  },
+  "disj": "NS1000N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "400/1000",
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    600.0,
+    830.0
+   ],
+   "415": [
+    500.0,
+    830.0
+   ],
+   "440": [
+    560.0,
+    900.0
+   ],
+   "380": [
+    500.0,
+    900.0
+   ]
+  },
+  "disj": "C1001N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "400/1000",
+  "contacteurs": [
+   "LC1-BM33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    670.0,
+    920.0
+   ],
+   "415": [
+    560.0,
+    920.0
+   ],
+   "230": [
+    300.0,
+    970.0
+   ],
+   "380": [
+    560.0,
+    1000.0
+   ],
+   "440": [
+    600.0,
+    960.0
+   ]
+  },
+  "disj": "NS1250N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "630/1250",
+  "contacteurs": [
+   "LC1-BP33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "DOL",
+  "src": "K139",
+  "points": {
+   "500": [
+    750.0,
+    1020.0
+   ],
+   "415": [
+    600.0,
+    1000.0
+   ],
+   "230": [
+    300.0,
+    970.0
+   ],
+   "380": [
+    600.0,
+    1100.0
+   ],
+   "440": [
+    670.0,
+    1080.0
+   ]
+  },
+  "disj": "C1251N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "630/1250",
+  "contacteurs": [
+   "LC1-BP33"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    1.5,
+    3.7
+   ],
+   "415": [
+    1.5,
+    3.5
+   ],
+   "440": [
+    1.5,
+    3.1
+   ],
+   "230": [
+    0.55,
+    2.8
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    2.2,
+    5.0
+   ],
+   "415": [
+    2.2,
+    4.8
+   ],
+   "440": [
+    2.2,
+    4.5
+   ],
+   "230": [
+    1.1,
+    4.4
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    3.0,
+    6.6
+   ],
+   "415": [
+    3.0,
+    6.5
+   ],
+   "440": [
+    3.0,
+    5.8
+   ],
+   "230": [
+    1.5,
+    6.1
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    4.0,
+    8.5
+   ],
+   "415": [
+    4.0,
+    8.2
+   ],
+   "440": [
+    4.0,
+    7.9
+   ],
+   "230": [
+    2.2,
+    8.7
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 10",
+    "plage": "4/6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    5.5,
+    11.5
+   ],
+   "415": [
+    5.5,
+    11.0
+   ],
+   "440": [
+    5.5,
+    10.4
+   ],
+   "230": [
+    3.0,
+    11.5
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 12",
+    "plage": "5,5/8"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    7.5,
+    15.5
+   ],
+   "415": [
+    7.5,
+    14.0
+   ],
+   "440": [
+    7.5,
+    13.7
+   ],
+   "230": [
+    4.0,
+    14.5
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    9.0,
+    17.0
+   ],
+   "440": [
+    9.0,
+    16.9
+   ],
+   "230": [
+    5.5,
+    20.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    11.0,
+    21.0
+   ],
+   "440": [
+    11.0,
+    20.1
+   ],
+   "380": [
+    11.0,
+    22.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    15.0,
+    30.0
+   ],
+   "415": [
+    15.0,
+    28.0
+   ],
+   "440": [
+    15.0,
+    26.5
+   ],
+   "230": [
+    7.5,
+    28.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    18.5,
+    37.0
+   ],
+   "415": [
+    22.0,
+    40.0
+   ],
+   "440": [
+    22.0,
+    39.0
+   ],
+   "230": [
+    11.0,
+    39.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    25.0,
+    47.0
+   ],
+   "380": [
+    22.0,
+    44.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "440": [
+    30.0,
+    51.5
+   ],
+   "230": [
+    15.0,
+    52.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    30.0,
+    59.0
+   ],
+   "415": [
+    37.0,
+    66.0
+   ],
+   "440": [
+    37.0,
+    64.0
+   ],
+   "230": [
+    18.5,
+    64.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    37.0,
+    72.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    45.0,
+    80.0
+   ],
+   "440": [
+    45.0,
+    76.0
+   ],
+   "230": [
+    22.0,
+    75.0
+   ]
+  },
+  "disj": "NS80H-MA",
+  "cal": "80",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    1.5,
+    3.7
+   ],
+   "415": [
+    1.5,
+    3.5
+   ],
+   "440": [
+    1.5,
+    3.1
+   ],
+   "230": [
+    0.55,
+    2.8
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 07",
+    "plage": "1,6/2,5"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    2.2,
+    5.0
+   ],
+   "415": [
+    2.2,
+    4.8
+   ],
+   "440": [
+    2.2,
+    4.5
+   ],
+   "230": [
+    1.1,
+    4.4
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "6,3",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    3.0,
+    6.6
+   ],
+   "415": [
+    3.0,
+    6.5
+   ],
+   "440": [
+    3.0,
+    5.8
+   ],
+   "230": [
+    1.5,
+    6.1
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 08",
+    "plage": "2,5/4"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    4.0,
+    8.5
+   ],
+   "415": [
+    4.0,
+    8.2
+   ],
+   "440": [
+    4.0,
+    7.9
+   ],
+   "230": [
+    2.2,
+    8.7
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 10",
+    "plage": "4/6"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    5.5,
+    11.5
+   ],
+   "415": [
+    5.5,
+    11.0
+   ],
+   "440": [
+    5.5,
+    10.4
+   ],
+   "230": [
+    3.0,
+    11.5
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "12,5",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 12",
+    "plage": "5,5/8"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    7.5,
+    15.5
+   ],
+   "415": [
+    7.5,
+    14.0
+   ],
+   "440": [
+    7.5,
+    13.7
+   ],
+   "230": [
+    4.0,
+    14.5
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D09"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 14",
+    "plage": "7/10"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    9.0,
+    17.0
+   ],
+   "440": [
+    9.0,
+    16.9
+   ],
+   "230": [
+    5.5,
+    20.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    11.0,
+    21.0
+   ],
+   "440": [
+    11.0,
+    20.1
+   ],
+   "380": [
+    11.0,
+    22.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "25",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D12"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 16",
+    "plage": "9/13"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    15.0,
+    30.0
+   ],
+   "415": [
+    15.0,
+    28.0
+   ],
+   "440": [
+    15.0,
+    26.5
+   ],
+   "230": [
+    7.5,
+    28.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 21",
+    "plage": "12/18"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    18.5,
+    37.0
+   ],
+   "415": [
+    22.0,
+    40.0
+   ],
+   "440": [
+    22.0,
+    39.0
+   ],
+   "230": [
+    11.0,
+    39.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "50",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D18"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D13 22",
+    "plage": "17/25"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    25.0,
+    47.0
+   ],
+   "380": [
+    22.0,
+    44.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "440": [
+    30.0,
+    51.5
+   ],
+   "230": [
+    15.0,
+    52.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 53",
+    "plage": "23/32"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    30.0,
+    59.0
+   ],
+   "415": [
+    37.0,
+    66.0
+   ],
+   "440": [
+    37.0,
+    64.0
+   ],
+   "230": [
+    18.5,
+    64.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 55",
+    "plage": "30/40"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    37.0,
+    72.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D40"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    45.0,
+    80.0
+   ],
+   "440": [
+    45.0,
+    76.0
+   ],
+   "230": [
+    22.0,
+    75.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "380": [
+    45.0,
+    85.0
+   ],
+   "230": [
+    25.0,
+    85.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 57",
+    "plage": "37/50"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K140",
+  "points": {
+   "415": [
+    55.0,
+    100.0
+   ],
+   "440": [
+    55.0,
+    96.0
+   ],
+   "230": [
+    30.0,
+    100.0
+   ]
+  },
+  "disj": "NS100N/H/L-MA",
+  "cal": "100",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D50"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 59",
+    "plage": "48/65"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    55.0,
+    105.0
+   ]
+  },
+  "disj": "NS160N/H/L-MA",
+  "cal": "150",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 59",
+    "plage": "48/65"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    75.0,
+    140.0
+   ],
+   "415": [
+    75.0,
+    135.0
+   ],
+   "440": [
+    75.0,
+    124.0
+   ],
+   "230": [
+    37.0,
+    125.0
+   ]
+  },
+  "disj": "NS160N/H/L-MA",
+  "cal": "150",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D80"
+  ],
+  "relais": [
+   {
+    "ref": "LR2-D33 63",
+    "plage": "63/80"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    75.0,
+    140.0
+   ],
+   "230": [
+    45.0,
+    150.0
+   ]
+  },
+  "disj": "NS160N/H/L-MA",
+  "cal": "150",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 67",
+    "plage": "60/100"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC3-F115"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    90.0,
+    160.0
+   ],
+   "440": [
+    90.0,
+    156.0
+   ],
+   "380": [
+    90.0,
+    170.0
+   ]
+  },
+  "disj": "NS250N/H/L-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 67",
+    "plage": "60/100"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC3-F115"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "440": [
+    110.0,
+    180.0
+   ],
+   "230": [
+    55.0,
+    180.0
+   ]
+  },
+  "disj": "NS250N/H/L-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 69",
+    "plage": "90/150"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC3-F115"
+    ],
+    "relais": [
+     {
+      "ref": "LR9-F53 67",
+      "plage": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    110.0,
+    200.0
+   ],
+   "380": [
+    110.0,
+    210.0
+   ]
+  },
+  "disj": "NS250N/H/L-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D115"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 69",
+    "plage": "90/150"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC3-F115"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "440": [
+    132.0,
+    215.0
+   ]
+  },
+  "disj": "NS250N/H/L-MA",
+  "cal": "220",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D150"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 69",
+    "plage": "90/150"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC3-F150"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    132.0,
+    250.0
+   ],
+   "415": [
+    132.0,
+    230.0
+   ],
+   "230": [
+    75.0,
+    250.0
+   ]
+  },
+  "disj": "NS400N/H/L-MA",
+  "cal": "320",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-D150"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 69",
+    "plage": "90/150"
+   }
+  ],
+  "alts": [
+   {
+    "contacteurs": [
+     "LC3-F150"
+    ],
+    "relais": []
+   }
+  ]
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    160.0,
+    300.0
+   ],
+   "415": [
+    160.0,
+    270.0
+   ],
+   "440": [
+    160.0,
+    256.0
+   ],
+   "230": [
+    90.0,
+    312.0
+   ]
+  },
+  "disj": "NS400N/H/L-MA",
+  "cal": "320",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F185"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F53 71",
+    "plage": "132/220"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    200.0,
+    380.0
+   ],
+   "415": [
+    220.0,
+    380.0
+   ],
+   "440": [
+    220.0,
+    360.0
+   ],
+   "230": [
+    110.0,
+    360.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F265"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "440": [
+    250.0,
+    401.0
+   ],
+   "380": [
+    220.0,
+    420.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F265"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    250.0,
+    480.0
+   ],
+   "415": [
+    250.0,
+    430.0
+   ],
+   "230": [
+    150.0,
+    480.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F330"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "440": [
+    300.0,
+    480.0
+   ]
+  },
+  "disj": "NS630N/H/L-MA",
+  "cal": "500",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F330"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    300.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ]
+  },
+  "disj": "NS800N/H/L Micrologic 5.0",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    300.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ]
+  },
+  "disj": "C801N/H STR35ME",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "380": [
+    300.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ]
+  },
+  "disj": "C1001L-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 75",
+    "plage": "200/330"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    335.0,
+    580.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "NS800N/H/L Micrologic 5.0",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    335.0,
+    580.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C801N/H STR35ME",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    335.0,
+    580.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C1001L-STR35ME",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    375.0,
+    620.0
+   ],
+   "440": [
+    400.0,
+    627.0
+   ]
+  },
+  "disj": "NS800N/H/L Micrologic 5.0",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    400.0,
+    665.0
+   ],
+   "440": [
+    450.0,
+    706.0
+   ]
+  },
+  "disj": "NS800N/H/L Micrologic 5.0",
+  "cal": "800",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K141",
+  "points": {
+   "415": [
+    400.0,
+    665.0
+   ],
+   "440": [
+    450.0,
+    706.0
+   ]
+  },
+  "disj": "NS1000N/H/L Micrologic 5.0",
+  "cal": "1000",
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [
+   {
+    "ref": "LR9-F73 79",
+    "plage": "300/500"
+   }
+  ],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    15.0,
+    30.0
+   ],
+   "415": [
+    15.0,
+    28.0
+   ],
+   "440": [
+    15.0,
+    26.5
+   ],
+   "230": [
+    7.5,
+    28.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "24/40",
+  "contacteurs": [
+   "LC3-D18"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    18.5,
+    37.0
+   ],
+   "415": [
+    22.0,
+    40.0
+   ],
+   "440": [
+    22.0,
+    39.0
+   ],
+   "230": [
+    11.0,
+    39.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "30/50",
+  "contacteurs": [
+   "LC3-D18"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    25.0,
+    47.0
+   ],
+   "380": [
+    22.0,
+    44.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "30/50",
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "440": [
+    30.0,
+    51.5
+   ],
+   "230": [
+    15.0,
+    52.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    30.0,
+    55.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC3-D32"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    30.0,
+    59.0
+   ],
+   "415": [
+    37.0,
+    66.0
+   ],
+   "440": [
+    37.0,
+    64.0
+   ],
+   "230": [
+    18.5,
+    64.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC3-D40"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    37.0,
+    72.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "48/80",
+  "contacteurs": [
+   "LC3-D40"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    45.0,
+    80.0
+   ],
+   "440": [
+    45.0,
+    76.0
+   ],
+   "230": [
+    22.0,
+    75.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "60/100",
+  "contacteurs": [
+   "LC3-D50"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    45.0,
+    85.0
+   ],
+   "230": [
+    25.0,
+    85.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "60/100",
+  "contacteurs": [
+   "LC3-D50"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    55.0,
+    100.0
+   ],
+   "440": [
+    55.0,
+    96.0
+   ],
+   "230": [
+    30.0,
+    100.0
+   ]
+  },
+  "disj": "NS100N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "60/100",
+  "contacteurs": [
+   "LC3-D50"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    55.0,
+    105.0
+   ]
+  },
+  "disj": "NS160N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "90/150",
+  "contacteurs": [
+   "LC3-D80"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    75.0,
+    140.0
+   ],
+   "415": [
+    75.0,
+    135.0
+   ],
+   "440": [
+    75.0,
+    124.0
+   ],
+   "230": [
+    37.0,
+    125.0
+   ]
+  },
+  "disj": "NS160N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "90/150",
+  "contacteurs": [
+   "LC3-D80"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    75.0,
+    140.0
+   ],
+   "230": [
+    45.0,
+    150.0
+   ]
+  },
+  "disj": "NS160N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "90/150",
+  "contacteurs": [
+   "LC3-D115",
+   "LC3-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    90.0,
+    160.0
+   ],
+   "440": [
+    90.0,
+    156.0
+   ],
+   "380": [
+    90.0,
+    170.0
+   ]
+  },
+  "disj": "NS250N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC3-D115",
+   "LC3-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    110.0,
+    210.0
+   ],
+   "415": [
+    110.0,
+    200.0
+   ],
+   "440": [
+    110.0,
+    180.0
+   ],
+   "230": [
+    55.0,
+    180.0
+   ]
+  },
+  "disj": "NS250N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC3-D115",
+   "LC3-F115"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "440": [
+    132.0,
+    215.0
+   ]
+  },
+  "disj": "NS250N/H/L",
+  "cal": null,
+  "decl": "STR22ME",
+  "irm": null,
+  "irth_decl": "131/220",
+  "contacteurs": [
+   "LC3-D150",
+   "LC3-F150"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    132.0,
+    250.0
+   ],
+   "415": [
+    132.0,
+    230.0
+   ],
+   "230": [
+    75.0,
+    250.0
+   ]
+  },
+  "disj": "NS400N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "190/320",
+  "contacteurs": [
+   "LC3-D150",
+   "LC3-F150"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    160.0,
+    300.0
+   ],
+   "415": [
+    160.0,
+    270.0
+   ],
+   "440": [
+    160.0,
+    256.0
+   ],
+   "230": [
+    90.0,
+    312.0
+   ]
+  },
+  "disj": "NS400N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "190/320",
+  "contacteurs": [
+   "LC3-F185"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    200.0,
+    380.0
+   ],
+   "415": [
+    220.0,
+    380.0
+   ],
+   "440": [
+    220.0,
+    360.0
+   ],
+   "230": [
+    110.0,
+    360.0
+   ]
+  },
+  "disj": "NS630N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "300/500",
+  "contacteurs": [
+   "LC3-F265"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "440": [
+    250.0,
+    401.0
+   ],
+   "380": [
+    220.0,
+    420.0
+   ]
+  },
+  "disj": "NS630N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "300/500",
+  "contacteurs": [
+   "LC3-F265"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    250.0,
+    480.0
+   ],
+   "415": [
+    250.0,
+    430.0
+   ],
+   "440": [
+    300.0,
+    480.0
+   ],
+   "230": [
+    150.0,
+    480.0
+   ]
+  },
+  "disj": "NS630N/H/L",
+  "cal": null,
+  "decl": "STR43ME",
+  "irm": null,
+  "irth_decl": "300/500",
+  "contacteurs": [
+   "LC3-F330"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    300.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    300.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ]
+  },
+  "disj": "C801N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "380": [
+    300.0,
+    570.0
+   ],
+   "415": [
+    300.0,
+    510.0
+   ],
+   "440": [
+    335.0,
+    540.0
+   ],
+   "230": [
+    160.0,
+    520.0
+   ]
+  },
+  "disj": "C1001L",
+  "cal": null,
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    335.0,
+    580.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    335.0,
+    580.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C801N/H",
+  "cal": null,
+  "decl": "STR55UE",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    335.0,
+    580.0
+   ],
+   "440": [
+    375.0,
+    590.0
+   ]
+  },
+  "disj": "C1001L",
+  "cal": null,
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    375.0,
+    620.0
+   ],
+   "440": [
+    400.0,
+    627.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC3-F400"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    400.0,
+    665.0
+   ],
+   "440": [
+    450.0,
+    706.0
+   ]
+  },
+  "disj": "NS800N/H/L",
+  "cal": null,
+  "decl": "Micrologic 5.0",
+  "irm": null,
+  "irth_decl": "320/800",
+  "contacteurs": [
+   "LC3-F500"
+  ],
+  "relais": [],
+  "alts": []
+ },
+ {
+  "type": 1,
+  "demarrage": "YD",
+  "src": "K142",
+  "points": {
+   "415": [
+    400.0,
+    665.0
+   ],
+   "440": [
+    450.0,
+    706.0
+   ]
+  },
+  "disj": "NS1000N/H/L",
+  "cal": null,
+  "decl": null,
+  "irm": null,
+  "irth_decl": null,
+  "contacteurs": [
+   "LC3-F500"
+  ],
+  "relais": [],
+  "alts": []
+ }
+]

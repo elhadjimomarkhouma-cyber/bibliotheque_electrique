@@ -1,0 +1,2 @@
+categorie,reference,fabricant,description,tension_v,courant_a,puissance_ac3_kw,tension_bobine_v,nb_poles,contacts_auxiliaires
+Contacteur,LC1D09M7,Schneider Electric,TeSys D 9A bobine 220V,690,9,4,220,3,1F+1O

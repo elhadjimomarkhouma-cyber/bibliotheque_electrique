@@ -1,0 +1,3 @@
+categorie,reference,fabricant,description,tension_v,courant_a,puissance_kw,vitesse_tr_min,nb_poles,couplage,cos_phi,rendement_pct,classe_rendement,indice_protection
+Moteur asynchrone,LSES 90 L,Leroy-Somer,Moteur triphasé 4 pôles,400,6.5,2.2,1435,4,Y/D,0.80,84.3,IE2,IP55
+Moteur asynchrone,M3BP 100 LA,ABB,Moteur triphasé fonte 4 pôles,400,8.2,3,1430,4,Y/D,0.81,86.4,IE3,IP55
