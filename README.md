@@ -1,3 +1,4 @@
+
 # ⚡ Assistant d'appareillage de départ-moteur
 
 À partir de quelques informations (puissance, tension, démarrage, protection, Icc, coordination, fabricant),
@@ -31,3 +32,7 @@ Tests : `pip install pytest` puis `pytest`.
 - Règles de choix du démarrage (≤ 5,5 kW direct, Y/Δ impossible si couplage Y…) = pratique courante, **hors documents**.
 
 Toujours vérifier sur la plaque signalétique et dans le catalogue à jour avant toute commande.
+=======
+# bibliotheque_electrique
+bibliotheque des reference pour depart moteur 
+ 
